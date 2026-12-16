@@ -1,5 +1,11 @@
 # TruthLib
 
+> In one sense, the Truth Mines were just another indexscape. Hundreds of thousands of specialized selections of the library's contents were accessible in similar ways -- and Yatima had climbed the Evolutionary Tree, hopscotched the Periodic Table, walked the avenue-like Timelines for the histories of fleshers, gleisners, and citizens. Half a megatau before, ve'd swum through the Eukaryotic Cell; every protein, every nucleotide, every carbohydrate drifting through the cytoplasm had broadcast gestalt tags with references to everything the library had to say about the molecule in question.
+>
+> In the Truth Mines though, the tags weren't just references; they included complete statements of the particular definitions, axioms, or theorems the objects represented. The Mines were self-contained: every mathematical result that fleshers and their descendants had ever proven was on display in its entirety. The library's exegesis was helpful - but the truths themselves were all there.
+>
+> — Greg Egan, *Diaspora*
+
 Hermetic **Nix + Lake** build and `.ixc` catalog orchestration repository for **TruthLib 0.1**, backed by [`argumentcomputer/ix`](https://github.com/argumentcomputer/ix) (`jcb/ixcc`).
 
 `ix` deliberately separates artifact algebra (`ix catalog assemble`, `ix catalog verify`, `ix aggregate --ixc`) from Lake/toolchain build orchestration. **TruthLib** compiles every upstream Lean 4 dependency in its own isolated Nix derivation, exports self-contained role-bound `.ixe` pieces across multiple Lean 4 toolchains (`v4.32.0`–`v4.37.0`), checks each piece with `ix check kernel` (`IxCK`), and assembles verified `Ix.Catalog` v3 (`.ixc`) directories ready for sharded GPU proving and `Shape 15` / `Shape 16` catalog aggregation.
