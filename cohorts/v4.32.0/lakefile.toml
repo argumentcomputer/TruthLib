@@ -1,0 +1,17 @@
+name = "TruthLibCohort_v4_32_0"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+[[require]]
+name = "ten-proofs"
+git = "https://github.com/openai/ten-proofs"
+rev = "94bc0feb6a9ff12c7d31d6de640a725c9d43d2b6"
+
+[[require]]
+name = "alpoge"
+git = "https://github.com/alerad/alpoge-lean"
+rev = "b8eec94711a9b73151929b78cbd7cb999a008590"

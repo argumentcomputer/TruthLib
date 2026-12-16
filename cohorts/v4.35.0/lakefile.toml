@@ -1,0 +1,33 @@
+name = "TruthLibCohort_v4_35_0"
+version = "0.1.0"
+
+[[require]]
+name = "lean_virtio"
+git = "https://github.com/google/lean-virtio"
+rev = "8fdd4f032a61c39f4c3c96bf8f6560c6160af4b8"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "GRH"
+git = "https://github.com/lsernau/grh-lean"
+rev = "72fead102f663d5c7a407964a13dc0cf9d977207"
+subDir = "grh-compact"
+
+[[require]]
+name = "SchoenfeldRH"
+git = "https://github.com/AndrewVSutherland/schoenfeld-rh-lean"
+rev = "0e52d7b1a83fb548f6395546828a923a2e3d9627"
+
+[[require]]
+name = "formal-quantum-computation"
+git = "https://github.com/google-deepmind/formal-quantum-computation"
+rev = "489edc7039aa4cdded53724b39ea90e33d2c88b4"
+
+[[require]]
+name = "crypto-verification"
+git = "https://github.com/google-deepmind/code-verification"
+rev = "72cffaefbd014bdc9dea1765251eb851cf02914a"

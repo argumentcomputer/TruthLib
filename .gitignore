@@ -1,0 +1,11 @@
+.lake/
+.direnv/
+result
+result-*
+out/
+proofs/
+*.ixe
+*.ixes
+*.ixc/
+*.ndjson
+*.ndjson.zst

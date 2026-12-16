@@ -1,0 +1,170 @@
+{
+  "v4.32.2": {
+    "aarch64-darwin": {
+      "hash": "sha256-6pnq2WmQG5/kx+e/NQuBKgJJ6aXOogR0pzfAzGR0a8A="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-ea7n7JD3IXV9Q/dddf4uZZ3tB/C05fFWnpKsmhg+P4E="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-LOZGzKnKtZiGMDp0oS46UwZfhRuqx9yGcngswMLTtAg="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-XyBp5vXbc3gPN0zLSc6OpkmqIKDOvwEWgWdEyZnOcqo="
+    }
+  },
+  "v4.33.0-rc1": {
+    "aarch64-darwin": {
+      "hash": "sha256-HuuI4Qbw/zEehFUu3V27dBXghRihgZfpMkks5PkL26U="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-MQnNSYKa2wltyFVXwxNFH7hovhXEJZaXGSBz2ZxLabA="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-2VZZktyoDq6NKKZ0VYytRhWRG+rKNf3VT989tvd+ShA="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-Jeez4Y7HWk4lKfwjGUvo48wxg9+ZtVP4cNihEcdIghA="
+    }
+  },
+  "v4.33.0-rc2": {
+    "aarch64-darwin": {
+      "hash": "sha256-E2snELxrvNAqE3ARdoc+CuYCHEHxq22vDbk3b/J/eh8="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-1JmNc0EaikXjse4+uicQ6uA+/L/Hvj6Wq7gu0JIXZG4="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-YC61hhBUSaBLEfkM/Tp9+ZXo8tWegnlbVYiRaZipbsU="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-SAEMfWJk3JkldOmw4J7OH5xkjo9RBgZrLNtoNKamCmw="
+    }
+  },
+  "v4.34.0-rc2": {
+    "aarch64-darwin": {
+      "hash": "sha256-ynmpKhXFbQJw2c26k2oHkz79FKfeY1tVsJgBl5znOQk="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-ZLQdtsFYFj5TpA/5UM3JePOJLLERKKTuBQ5N6OhyGJQ="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-0FWFkLsmGh2jp4LffUidu76PukhBu4f4cVQdIfL5ENE="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-PQEQQSA6ys8wDTQ6OWc/fSM3Qzl5k3l8lBNGrp5d8ag="
+    }
+  },
+  "v4.35.0-rc4": {
+    "aarch64-darwin": {
+      "hash": "sha256-dD9TbFjCWAV374kJhbQITpDGA5/OCZAY1cDGfBNyQhg="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-7T5kNxzy8RkzgR+e3bMFTO10ExI71Ji85Ksga/dqT8U="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-MhK98wRZ080g1gLjyNDyLSBenAU5/tFOighH/ySJK3Q="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-544UxUw5oUWUWDPPzbIZRY1lDCEIR6kNzvj6j/BatRo="
+    }
+  },
+  "v4.35.0": {
+    "aarch64-darwin": {
+      "hash": "sha256-wMbzTzW6HcxcSl/RBv76uetehGlxJiTdLIaNUbYxd8I="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-yPD4o5IOg5cYsTQ+Z4H9gKPpsQJPvNcHjrMPVOgGsCg="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-C0O+XH7Ps2AWVmpBAFq2K9sEdD5r/Vg35F95bvR1C04="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-colZekRUMkbJInuMrlAXZ+CVzhf21Ei5X8So3Jcmj20="
+    }
+  },
+  "v4.36.0-rc1": {
+    "aarch64-darwin": {
+      "hash": "sha256-n7sRAkkL/LZO6GULLBPzHAGYUAMChIbN6Bj/+qpFEp4="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-7TP+nXisox4jsDFZdHsHsCTIM8GOnT/RwBvTP3qtpzE="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-nkmAfZgoYONUMJr6TJmP2jUlg6m33CKh7Y0rpdVpBqA="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-JrPOoaAGrUGSFVILhmjc0/ap7roaEjdWVjpzn5xidLI="
+    }
+  },
+  "v4.36.0-rc2": {
+    "aarch64-darwin": {
+      "hash": "sha256-gAwJrbgaxmf9no5CEdVL3FzF4ZOxB1mfaucvae6bka0="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-eshMgN3RnfvkJ3vFDukW/KD+w2UA0w2tqunF6QTsYY0="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-bjEbj+zBCrnmKUkIx5k6zu6bkA4tWaD+RNspW0w2qR0="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-CgoyCGF+nquS8QQe+oOtlNQF5p0XL7ZUpi2/qfvFMTs="
+    }
+  },
+  "v4.36.0": {
+    "aarch64-darwin": {
+      "hash": "sha256-SaytqHSa0TQ+/xIko9JRCsYe1TNj03tec46MWH596r0="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-NUcZmBUhke+AlBjOW/Yfj8XyCeXjvgW0i9xJSf2z5yY="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-R2+dz3vuagcOOaaxXKt62kiwCGvZHW5hqhpFTT2kCc4="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-K3qx7YuS0uar+vQTRII7UQBk28nAJgysc+tJarLepus="
+    }
+  },
+  "v4.37.0-rc1": {
+    "aarch64-darwin": {
+      "hash": "sha256-LQ1df7a2rvGL20b3A1QVbYwQcXI9JuxVwSurvsXd7JM="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-qyjCw20/Xnm17ziYlvWF7wTGpyamJvcDeu9nWVwT0Eo="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-uuWOFONGBkF/ds7r8oRgm38UX+Wv5O9Ez8SVyCRYINU="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-Lhu7gyhwu4G3Exy3CxOuwsx+2fIuK9uyNrhgdq4gOC0="
+    }
+  },
+  "v4.37.0-rc2": {
+    "aarch64-darwin": {
+      "hash": "sha256-OFCf3CL+mo+Ndm+u6KIJuYLiZJaxYb3cTcER++Pzad4="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-hLlsqOBXX2ApRpe4KK7IDdn2X2bgxgJZONOt1+B7AEg="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-eiO/7CbDWZoQCFDEftdJVyyjW2Ih9TxvO2dtI8YgNOs="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-IfbBlQdlovz9NNmSWQT+ADL4XKBgHfFHA3s4s/4KHOY="
+    }
+  },
+  "v4.37.0": {
+    "aarch64-darwin": {
+      "hash": "sha256-woc++fLDQyzleuM6Whd8xbs6Hn1WbBVLo69bhfDGhnY="
+    },
+    "aarch64-linux": {
+      "hash": "sha256-+gmaqlGAo/5e6XZerKsNuI9MfFELOf4B0DCVZD/vBIM="
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-LRJxk/lmZLFgtW5vkOlMBU44NfBoFho8OO6wVfiALCA="
+    },
+    "x86_64-linux": {
+      "hash": "sha256-e4CN9gmFkafzzh1HPnptVQQ2g/yfs1JC23RM6HHyWkM="
+    }
+  }
+}

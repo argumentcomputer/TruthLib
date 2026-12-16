@@ -1,0 +1,64 @@
+name = "TruthLib"
+version = "0.1.0"
+defaultTargets = ["TruthLibMembers"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "TruthLibMembers"
+globs = ["Members.+"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[require]]
+name = "certifri-proofs"
+git = "https://github.com/argumentcomputer/CertiFRI"
+rev = "784c2b8995cd581e7088e8332d74845db6c76fbf"
+subDir = "Proofs"
+
+[[require]]
+name = "isp-hilbert-spaces"
+git = "https://github.com/anthropics/formal-math"
+rev = "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+subDir = "isp-hilbert-spaces"
+
+[[require]]
+name = "lattices"
+git = "https://github.com/anthropics/formal-math"
+rev = "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+subDir = "lattices"
+
+[[require]]
+name = "sampcert"
+git = "https://github.com/leanprover/SampCert"
+rev = "a2c53bb5ff790e729e252958060699b7eff898b9"
+
+[[require]]
+name = "PtxSem"
+git = "https://github.com/TensorLean/TensorLean"
+rev = "6d255d5dcb2ecf30fdbe3d6a91edb3d5ff33c6a2"
+subDir = "lean"
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "e7cc25ef7907e85531f9d50f775cf9f341359c46"
+
+[[require]]
+name = "LeanSha256"
+git = "https://github.com/etheorem/LeanSha256"
+rev = "d8a7dc10c8a089330f9a13632b6f2a2283e4e43b"
+
+[[require]]
+name = "Parser"
+git = "https://github.com/fgdorais/lean4-parser"
+rev = "e2c2439d75fe54df49f72f809d22ceeacf261f21"
+
+[[require]]
+name = "VerilLean"
+git = "https://github.com/verilog-proof/VerilLean"
+rev = "18acff7b33019bcbcc64154d5b6fdf566867f4d7"

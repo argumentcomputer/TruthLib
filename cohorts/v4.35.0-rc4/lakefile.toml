@@ -1,0 +1,12 @@
+name = "TruthLibCohort_v4_35_0_rc4"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "1f414401f69059aa7eead47b53ee40bd38455eeb"
+
+[[require]]
+name = "Cryptids"
+git = "https://github.com/google-deepmind/cryptids"
+rev = "b4d84c3c5a9561a5b5eaac611262014a367e8446"

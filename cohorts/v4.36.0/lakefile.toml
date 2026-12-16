@@ -1,0 +1,38 @@
+name = "TruthLibCohort_v4_36_0"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "Cedar"
+git = "https://github.com/cedar-policy/cedar-spec"
+rev = "b182068fb59ab06789b565e177156b7abceeafce"
+subDir = "cedar-lean"
+
+[[require]]
+name = "lean4lean"
+git = "https://github.com/digama0/lean4lean"
+rev = "d0d21c1f65677ea6b6cbf302e3c5f4b5d55c1436"
+
+[[require]]
+name = "Arklib"
+git = "https://github.com/Verified-zkEVM/ArkLib"
+rev = "deda46959a269473aa40b40a587028b86041a274"
+
+[[require]]
+name = "FLT"
+git = "https://github.com/ImperialCollegeLondon/FLT"
+rev = "c507a322670425d83dfe50d92647a4a3a6e35812"
+
+[[require]]
+name = "PrimeNumberTheoremAnd"
+git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd"
+rev = "471f10c8164d59ed782680c5cd5d884e632e43c9"
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG"
+rev = "b74053fde8c09f763d5537cedc5270ef8a8676b0"

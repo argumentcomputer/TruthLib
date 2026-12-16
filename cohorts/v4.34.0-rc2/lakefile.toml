@@ -1,0 +1,18 @@
+name = "TruthLibCohort_v4_34_0_rc2"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "85e3a25e006c35636f0e53b0e9296caca2685bc0"
+
+[[require]]
+name = "NavierStokesAndEuler"
+git = "https://github.com/openai/NavierStokesAndEuler"
+rev = "f9e8bc5b38b6e212696e8a30e3e91517af887bbd"
+
+[[require]]
+name = "TorusEuler"
+git = "https://github.com/mcoiculescu/EulerBlowupPublic"
+rev = "fd3a1588967810b9abe42a1dcf46ee662d6434e2"
+subDir = "formalization/lean"

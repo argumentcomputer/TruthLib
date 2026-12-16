@@ -1,0 +1,7 @@
+name = "TruthLibCohort_v4_37_0"
+version = "0.1.0"
+
+[[require]]
+name = "con-leche"
+git = "https://github.com/leanprover/con-leche"
+rev = "61dd3abd7ed891256ca75f5033a3653f2f3d0179"

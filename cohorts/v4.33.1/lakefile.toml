@@ -1,0 +1,24 @@
+name = "TruthLibCohort_v4_33_1"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[require]]
+name = "eth"
+git = "https://github.com/anthropics/formal-math"
+rev = "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+subDir = "eth"
+
+[[require]]
+name = "vp-vnp"
+git = "https://github.com/anthropics/formal-math"
+rev = "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+subDir = "vp-vnp"
+
+[[require]]
+name = "ExoticFourSphere"
+git = "https://github.com/manolesc/ExoticFourSphere"
+rev = "5845c7a2c1838138f1b73a862cb7225736977f77"

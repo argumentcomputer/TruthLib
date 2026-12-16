@@ -1,0 +1,20 @@
+{
+  "version": "1.1.0",
+  "packagesDir": ".lake/packages",
+  "packages": [
+    {
+      "url": "https://github.com/leanprover/con-leche",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "61dd3abd7ed891256ca75f5033a3653f2f3d0179",
+      "name": "con-leche",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "61dd3abd7ed891256ca75f5033a3653f2f3d0179",
+      "inherited": false,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "name": "TruthLibCohort_v4_37_0",
+  "lakeDir": ".lake"
+}

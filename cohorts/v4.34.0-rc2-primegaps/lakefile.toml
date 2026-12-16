@@ -1,0 +1,12 @@
+name = "TruthLibCohort_v4_34_0_rc2_primegaps"
+version = "0.1.0"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "bbcd1968ee6950abe88b85dba6995da346c4b2a8"
+
+[[require]]
+name = "primeGaps186"
+git = "https://github.com/openai/PrimeGaps186"
+rev = "61340d0b74163003b32756bb16e91d9209a5e330"
