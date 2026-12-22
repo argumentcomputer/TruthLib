@@ -6,9 +6,18 @@
 >
 > — Greg Egan, *Diaspora*
 
-Hermetic **Nix + Lake** build and `.ixc` catalog orchestration repository for **TruthLib 0.1**, backed by [`argumentcomputer/ix`](https://github.com/argumentcomputer/ix) (`jcb/ixcc`).
+Build and `.ixc` catalog orchestration repository for **TruthLib 0.1**, backed by [`argumentcomputer/ix`](https://github.com/argumentcomputer/ix) (`jcb/ixcc`).
 
-`ix` deliberately separates artifact algebra (`ix catalog assemble`, `ix catalog verify`, `ix aggregate --ixc`) from Lake/toolchain build orchestration. **TruthLib** compiles every upstream Lean 4 dependency in its own isolated Nix derivation, exports self-contained role-bound `.ixe` pieces across multiple Lean 4 toolchains (`v4.32.0`–`v4.37.0`), checks each piece with `ix check kernel` (`IxCK`), and assembles verified `Ix.Catalog` v3 (`.ixc`) directories ready for sharded GPU proving and `Shape 15` / `Shape 16` catalog aggregation.
+`ix` deliberately separates artifact algebra (`ix catalog assemble`, `ix catalog verify`, `ix aggregate --ixc`) from Lake/toolchain build orchestration. **TruthLib** builds each upstream Lean 4 library, exports self-contained role-bound Ixon environments (`.ixe`) across multiple Lean 4 toolchains (`v4.32.0`–`v4.37.0`), checks each one with `ix check kernel` (`IxCK`), and assembles verified `Ix.Catalog` v3 (`.ixc`) directories ready for sharded GPU proving and `Shape 15` / `Shape 16` catalog aggregation.
+
+There are two ways to build them:
+
+| Path | Lean toolchains | Mathlib | Where artifacts go | Use it for |
+| :--- | :--- | :--- | :--- | :--- |
+| **elan + Lake** ([`docs/pipeline.md`](docs/pipeline.md)) | `elan`, from each project's `lean-toolchain` | public cache (`lake exe cache get`) | oleans and `.ixe` files in S3 | The heavy member builds. This is the path the published environments come from. |
+| **Nix flake** (below) | `nix/toolchains.nix` | built from source, one derivation per dependency | the Nix store | Hermetic rebuilds, the roster tools, and the proving driver. |
+
+Both use the same `ix` binary, which is always built with Nix, the same patched `lean4export` revisions, and the same member definitions: the member list in `pipeline/Pipeline/Members.lean` mirrors the `nix/roster.nix` entries of the members built with elan. One elan member, `AlpogeAnonAbc`, has no roster entry yet.
 
 ---
 
@@ -16,11 +25,18 @@ Hermetic **Nix + Lake** build and `.ixc` catalog orchestration repository for **
 
 ```text
 TruthLib/
+├── docs/
+│   └── pipeline.md            # Building members with elan, publishing oleans and `.ixe` files to S3
+├── pipeline/                  # elan + Lake pipeline (no Nix toolchains): the `truthlib` tool
+│   ├── lakefile.toml          # Standalone Lake package, no dependencies, outside the root workspace
+│   ├── Main.lean              # Command line: members, status, run, launch, wait, restore, catalog, ...
+│   └── Pipeline/              # Members.lean (members, lean4export revision per toolchain), the
+│                              # build / ixon / publish stages, restore, catalog, exporters, systemd units
 ├── flake.nix                  # Flake outputs: catalog-{smoke,core,full}, piece-*, dep-*, apps
 ├── lean-toolchain             # Primary spine toolchain: leanprover/lean4:v4.34.1 (matches ix)
 ├── lakefile.toml              # Primary v4.34.1 spine Lake workspace
 ├── lake-manifest.json         # Transitively closed v4.34.1 manifest (1 Nix drv per dependency)
-├── Members/                   # Thin root import drivers for v4.34.1 native `ix compile` pieces
+├── Members/                   # Thin root import drivers for v4.34.1 native `ix compile` environments
 ├── cohorts/                   # Standard Lake workspaces grouped by (toolchain, mathlib_rev)
 │   ├── v4.32.0/               # OpenAITenProofs, AlpogeJacobian
 │   ├── v4.33.0-rc2/           # AnthropicZeta23 (Alpöge–Furman)
@@ -55,7 +71,25 @@ TruthLib/
 
 ---
 
-## Usage (CPU & GPU Boxes)
+## Usage: elan + Lake (Build Box)
+
+See [`docs/pipeline.md`](docs/pipeline.md) for setup, member configuration, the S3 layout and restore. In short:
+
+```bash
+cd pipeline
+lake exe truthlib launch --wait AnthropicISP   # lake build, compile to .ixe, kernel check, upload
+lake exe truthlib status                       # per-member stage state
+lake exe truthlib restore AnthropicISP         # on another machine: fetch oleans and the .ixe
+lake exe truthlib catalog /path/to/truthlib.ixc InitStd Mathlib AnthropicISP
+```
+
+The assembled `.ixc` directory is what step 4 below proves.
+
+---
+
+## Usage: Nix Flake (CPU & GPU Boxes)
+
+The flake needs no elan: every Lean toolchain, including those newer than `lean4-nix` ships (`nix/extra-toolchains.json`), is a Nix derivation, and no build step reaches the network. The cost is that each cohort's Mathlib is compiled from source.
 
 > **SHA-256 Git Repository Note:** This repository uses Git `objectFormat = sha256`. Until Nix's bundled `libgit2` supports SHA-256 Git repositories natively, pass `path:.` as the flake reference on local checkouts (and keep build/proving outputs outside the worktree or clean before `path:.` invocations).
 
@@ -78,13 +112,13 @@ nix flake update --flake path:. ix
 
 For local unpushed `ix` commits, pass `--override-input ix git+file:///path/to/ix?rev=<sha>`.
 
-### 3. Build Dependencies, Individual `.ixe` Pieces, or `.ixc` Catalogs (CPU Box)
+### 3. Build Dependencies, Individual `.ixe` Environments, or `.ixc` Catalogs (CPU Box)
 
 ```bash
 # 1. Fast 3-toolchain smoke test (zero Mathlib)
 nix build path:.#catalog-smoke -L
 
-# 2. Warm a shared cohort Mathlib derivation or build a single member piece
+# 2. Warm a shared cohort Mathlib derivation or build a single member's .ixe
 nix build path:.#dep-v4-34-1-mathlib -L
 nix build path:.#piece-AnthropicISP -L
 nix build path:.#piece-AlpogeGrhCompact -L

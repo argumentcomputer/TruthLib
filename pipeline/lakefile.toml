@@ -1,0 +1,10 @@
+name = "truthlib"
+version = "0.1.0"
+defaultTargets = ["truthlib"]
+
+[[lean_lib]]
+name = "Pipeline"
+
+[[lean_exe]]
+name = "truthlib"
+root = "Main"
